@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sprint Master ⏱️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="logo">⏱ Sprint Master</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Stopwatch</a></li>
+      <li><a href="#">Lap Records</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>Welcome to Sprint Master</h1>
+    <p>Measure every second with precision</p>
+  </header>
+
+  <!-- Stopwatch Section -->
+  <section class="stopwatch-container">
+    <div class="stopwatch">
+      <h2 id="display">00:00:00</h2>
+      <div class="buttons">
+        <button id="start">Start</button>
+        <button id="pause">Pause</button>
+        <button id="reset">Reset</button>
+        <button id="lap">Lap</button>
+      </div>
+    </div>
+
+    <!-- Lap Times -->
+    <div class="laps">
+      <h3>Lap Times</h3>
+      <ul id="lapsList"></ul>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
