@@ -1,0 +1,163 @@
+/* Reset + Background */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  background: #222;
+  color: #fff;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  width: 40px;
+  height: 40px;
+  background: #4CAF50;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* Task Input Section */
+.task-input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 25px auto;
+  max-width: 900px;
+  flex-wrap: wrap;
+}
+
+.task-input input, 
+.task-input button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.task-input input[type="text"] {
+  flex: 1;
+  min-width: 220px;
+}
+
+.task-input input[type="date"],
+.task-input input[type="time"] {
+  min-width: 150px;
+}
+
+.task-input button {
+  background: #28a745;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.task-input button:hover {
+  background: #218838;
+}
+
+/* Sections */
+.sections {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 30px;
+}
+
+.task-section {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  width: 250px;
+  min-height: 80px;
+}
+
+.task-section h2 {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  background: #f1f1f1;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+}
+
+/* Colors for tasks */
+li.pending {
+  color: blue;
+  background: #e3f2fd;
+}
+
+li.completed {
+  color: black;
+  background: #dcedc8;
+  text-decoration: line-through;
+}
+
+li.upcoming {
+  color: #ff9800;
+  background: #fff3e0;
+}
+
+/* Buttons inside tasks */
+.task-buttons button {
+  margin-left: 5px;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.task-buttons .edit {
+  background: #ffc107;
+  color: black;
+}
+
+.task-buttons .done {
+  background: #28a745;
+  color: white;
+}
