@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triple Strike - Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>🔥 Triple Strike 🔥</h1>
+    
+    <div class="mode-select">
+      <button onclick="setMode('pvp')">👥 Player vs Player</button>
+      <button onclick="showDifficulty()">🤖 Player vs Computer</button>
+    </div>
+
+    <!-- Difficulty buttons (hidden initially) -->
+    <div class="difficulty" id="difficulty">
+      <p>Select Difficulty:</p>
+      <button onclick="setMode('ai','easy')">Easy 😅</button>
+      <button onclick="setMode('ai','medium')">Medium 🙂</button>
+      <button onclick="setMode('ai','hard')">Hard 😈</button>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <div class="scoreboard" id="scoreboard">
+      X Wins: 0 | O Wins: 0 | Draws: 0
+    </div>
+
+    <div class="controls">
+      <button onclick="resetBoard()">🔄 Restart Game</button>
+      <button onclick="resetScore()">🧹 Reset Score</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
